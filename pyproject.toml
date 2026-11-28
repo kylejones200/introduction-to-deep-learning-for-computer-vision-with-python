@@ -1,0 +1,13 @@
+[project]
+name = "introduction-to-deep-learning-for-computer-vision-with-python"
+version = "0.1.0"
+description = "Companion code for Medium article: introduction to deep learning for computer vision with Python"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.8",
+    "numpy>=1.26",
+    "opencv-python>=4.8,<5",  # article uses cv2.dnn.readNetFromCaffe (absent in 5.x)
+]
+
+[tool.uv]
+package = false
