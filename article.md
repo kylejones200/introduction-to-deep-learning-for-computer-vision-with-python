@@ -121,20 +121,9 @@ from google.colab import drive
 from matplotlib import pyplot as plt
 ```
 
-The first part of the code is used to mount Google Drive, which allows you to access files saved in your Google Drive account.
-
-```python
-from google.colab import drive
-drive.mount('/content/drive')
-Mounted at /content/drive
-```
-
 The code below constructs an argument parser that allows you to input the paths to the input image, pre-trained model, deploy prototxt file, and ImageNet labels file.
 
 ```python
-from google.colab import drive
-# Mount Google Drive
-drive.mount('/content/drive')
 # Construct the argument parser and parse the arguments
 parser = argparse.ArgumentParser()
 parser.add_argument("-i", " - image", required=True, help="path to input image") 
@@ -275,13 +264,13 @@ for (i, idx) in enumerate(idxs):
 plt.imshow(image)
 plt.show()
 
-[INFO] loading model…
-[INFO] classification took 0.15972 seconds
-[INFO] 1. label: valley, probability: 0.89233
-[INFO] 2. label: cliff, probability: 0.056438
-[INFO] 3. label: geyser, probability: 0.010541
-[INFO] 4. label: promontory, probability: 0.0098734
-[INFO] 5. label: dam, probability: 0.0072059
+# output: [INFO] loading model…
+# output: [INFO] classification took 0.15972 seconds
+# output: [INFO] 1. label: valley, probability: 0.89233
+# output: [INFO] 2. label: cliff, probability: 0.056438
+# output: [INFO] 3. label: geyser, probability: 0.010541
+# output: [INFO] 4. label: promontory, probability: 0.0098734
+# output: [INFO] 5. label: dam, probability: 0.0072059
 ```
 
 Reference: [https://pyimagesearch.com/2017/08/21/deep-learning-with-opencv/](https://pyimagesearch.com/2017/08/21/deep-learning-with-opencv/) explained the code in a very simple way and it was easy to understand. Thanks to pyimage search.
